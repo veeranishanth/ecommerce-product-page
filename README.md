@@ -6,13 +6,13 @@ A modern, responsive single-product e-commerce website built using **HTML5, CSS3
 
 ## Live Demo
 
-🔗 https://your-username.github.io/your-repository/
+🔗 https://veeranishanth.github.io/ecommerce-product-page/
 
 ---
 
 ## GitHub Repository
 
-🔗 https://github.com/your-username/your-repository
+🔗 https://github.com/veeranishanth/ecommerce-product-page
 
 ---
 
